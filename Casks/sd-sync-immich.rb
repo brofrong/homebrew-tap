@@ -1,6 +1,6 @@
 cask "sd-sync-immich" do
-  version "0.7.0"
-  sha256 "06e8ec5990611da129b6f5c5283b67db8742318f70c56142c435b3715c0eaa8c"
+  version "0.7.1"
+  sha256 "5dd2ff6cebb6a510830057ce876d98915e06128066236eb92768d39c43febb33"
 
   url "https://github.com/brofrong/sd-sync-immich/releases/download/v#{version}/SD-Sync-Immich.dmg"
   name "SD Sync Immich"
